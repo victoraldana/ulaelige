@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ULA Elige - Elecciones Universitarias</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="glass-header">
+        <div class="logo">
+            <span class="logo-ula">ULA</span><span class="logo-elige">ELIGE</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#rector">Rector</a></li>
+                <li><a href="#vicerrector-academico">Vicerrector Académico</a></li>
+                <li><a href="#vicerrector-administrativo">Vicerrector Admin.</a></li>
+                <li><a href="#secretario">Secretario</a></li>
+                <li><a href="#decanos">Decanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SECCIÓN ESTILO LA VELADA: CANDIDATOS A RECTOR -->
+        <section id="rector" class="hero-velada">
+            <div class="active-stage">
+                <!-- Texto de fondo gigante -->
+                <div class="background-text" id="bg-text">ULA</div>
+                
+                <div class="active-candidate-wrapper">
+                    <img src="assets/castillo.png" id="main-candidate-img" alt="Candidato" onerror="this.onerror=null;this.src='assets/silhouette.png';">
+                    
+                    <!-- Floating Info Panel -->
+                    <div class="floating-info" id="floating-info">
+                        <div class="floating-info-content">
+                            <i class="fas fa-quote-left floating-icon"></i>
+                            <p id="main-candidate-short-bio">Presidente de APULA y del IPP-ULA. Profesor de la Facultad de Medicina.</p>
+                            <button id="btn-ver-mas" class="btn-ver-mas">VER MÁS INFO</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="active-candidate-info">
+                    <h2 id="main-candidate-lastname">CASTILLO BLANCO</h2>
+                    <h3 id="main-candidate-firstname">VIRGILIO RAFAEL</h3>
+                    <div class="role-badge">CANDIDATO A RECTOR</div>
+                </div>
+            </div>
+            
+            <div class="thumbnails-container">
+                <!-- Thumbnails para selección con Data Attributes -->
+                <div class="thumbnail active" data-index="0" 
+                     data-lastname="CASTILLO BLANCO" 
+                     data-firstname="VIRGILIO RAFAEL" 
+                     data-img="assets/castillo.png"
+                     data-short="Presidente de APULA y del IPP-ULA. Profesor de la Facultad de Medicina."
+                     data-full="El Dr. Virgilio Rafael Castillo Blanco es un destacado profesor de la Facultad de Medicina. Es ampliamente conocido en la comunidad universitaria por su rol como presidente de la Asociación de Profesores de la Universidad de los Andes (APULA) y del Instituto de Previsión del Profesorado (IPP-ULA). Encabeza la plataforma electoral 'Impulsores de la Transformación Universitaria'.">
+                    <div class="thumb-img-wrapper">
+                        <img src="assets/castillo.png" onerror="this.onerror=null;this.src='assets/silhouette.png';">
+                    </div>
+                    <div class="thumb-name">CASTILLO</div>
+                </div>
+                
+                <div class="thumbnail" data-index="1" 
+                     data-lastname="GRIMA GALLARDO" 
+                     data-firstname="PEDRO" 
+                     data-img="assets/grima.png"
+                     data-short="Científico e investigador. Doctor en Ciencia de los Materiales (Sorbonne)."
+                     data-full="El Dr. Pedro Grima Gallardo es un reconocido científico e investigador. Posee un Doctorado en Ciencia de los Materiales por la prestigiosa Universidad Pierre et Marie Curie (Sorbonne, París). Ha ocupado cargos como presidente de Fundacite Mérida y del Centro de Investigaciones de Astronomía (CIDA).">
+                    <div class="thumb-img-wrapper">
+                        <img src="assets/grima.png" onerror="this.onerror=null;this.src='assets/silhouette.png';">
+                    </div>
+                    <div class="thumb-name">GRIMA</div>
+                </div>
+
+                <div class="thumbnail" data-index="2" 
+                     data-lastname="LÓPEZ MONTILLA" 
+                     data-firstname="JUAN CARLOS" 
+                     data-img="assets/lopez.png"
+                     data-short="Candidato formal al Rectorado para el periodo 2026."
+                     data-full="Juan Carlos López Montilla figura como candidato formal inscrito para el proceso electoral a Rector de la ULA, con un perfil enfocado en su trabajo interno dentro de la universidad, su visión académica y su propuesta rectoral para la nueva etapa institucional.">
+                    <div class="thumb-img-wrapper">
+                        <img src="assets/lopez.png" onerror="this.onerror=null;this.src='assets/silhouette.png';">
+                    </div>
+                    <div class="thumb-name">LÓPEZ</div>
+                </div>
+
+                <div class="thumbnail" data-index="3" 
+                     data-lastname="MOROCOIMA" 
+                     data-firstname="MANUEL JOAQUÍN" 
+                     data-img="assets/morocoima.png"
+                     data-short="Profesor titular de Física. Ex-Secretario Interino de la Universidad."
+                     data-full="El profesor Manuel Joaquín Morocoima es profesor titular adscrito al Departamento de Física de la Facultad de Ciencias. Tiene amplia experiencia en el gobierno universitario, habiéndose desempeñado como Secretario de la Universidad en calidad de interino. Pertenece a la plancha electoral 'Nuevo País, Nueva Universidad'.">
+                    <div class="thumb-img-wrapper">
+                        <img src="assets/morocoima.png" onerror="this.onerror=null;this.src='assets/silhouette.png';">
+                    </div>
+                    <div class="thumb-name">MOROCOIMA</div>
+                </div>
+
+                <div class="thumbnail" data-index="4" 
+                     data-lastname="PÁEZ MONZÓN" 
+                     data-firstname="GERARD ALBERT" 
+                     data-img="assets/paez.png"
+                     data-short="Experto en microprocesadores. CEO y Fundador de Ignis Gravitas Inc."
+                     data-full="Gerard Albert Páez Monzón es profesor titular adscrito al Departamento de Computación de la Escuela de Sistemas (Facultad de Ingeniería). Tiene una gran trayectoria internacional en el área de microprocesadores y arquitectura de computadores. Además de su vida académica, es fundador y CEO de la startup tecnológica Ignis Gravitas Inc.">
+                    <div class="thumb-img-wrapper">
+                        <img src="assets/paez.png" onerror="this.onerror=null;this.src='assets/silhouette.png';">
+                    </div>
+                    <div class="thumb-name">PÁEZ</div>
+                </div>
+
+                <div class="thumbnail" data-index="5" 
+                     data-lastname="ROSENZWEIG LEVY" 
+                     data-firstname="PATRICIA" 
+                     data-img="assets/rosenzweig.png"
+                     data-short="Actual Vicerrectora Académica. Primera mujer licenciada en Física de la ULA."
+                     data-full="La Dra. Patricia Rosenzweig Levy es una destacada científica venezolana y la actual Vicerrectora Académica de la ULA (la primera mujer en ocupar este cargo). Además, hizo historia al ser la primera mujer licenciada en Física egresada de esta universidad. En diversas ocasiones ha fungido como Rectora Encargada.">
+                    <div class="thumb-img-wrapper">
+                        <img src="assets/rosenzweig.png" onerror="this.onerror=null;this.src='assets/silhouette.png';">
+                    </div>
+                    <div class="thumb-name">ROSENZWEIG</div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <p>Conoce los demás cargos</p>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <!-- OTROS CARGOS -->
+        <section id="vicerrector-academico" class="secondary-section glass-card-large">
+            <h2 class="section-title">Vicerrector Académico</h2>
+            <div class="candidates-grid">
+                <div class="mini-card"><div class="mini-img"><img src="assets/andara.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Andara, Ángel José</p></div>
+                <div class="mini-card"><div class="mini-img"><img src="assets/betancourt.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Betancourt Hitcher, Luis R.</p></div>
+                <div class="mini-card"><div class="mini-img"><img src="assets/boueiri.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Boueiri Bassil, Sonia</p></div>
+                <div class="mini-card"><div class="mini-img"><img src="assets/celis.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Celis de Arce, María T.</p></div>
+                <div class="mini-card"><div class="mini-img"><img src="assets/jugo.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Jugo Burguera, Luis A.</p></div>
+                <div class="mini-card"><div class="mini-img"><img src="assets/rivas.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Rivas Torres, Frank E.</p></div>
+                <div class="mini-card"><div class="mini-img"><img src="assets/rivero.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Rivero Ballestero, Juan C.</p></div>
+            </div>
+        </section>
+
+        <section id="vicerrector-administrativo" class="secondary-section glass-card-large">
+            <h2 class="section-title">Vicerrector Administrativo</h2>
+            <div class="candidates-grid">
+                <div class="mini-card"><div class="mini-img"><img src="assets/garcia.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>García Santiago, Francisco</p></div>
+                <div class="mini-card"><div class="mini-img"><img src="assets/luciani.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Luciani Toro, Laura Rosa</p></div>
+                <div class="mini-card"><div class="mini-img"><img src="assets/molina.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Molina Colmenares, Víctor</p></div>
+                <div class="mini-card"><div class="mini-img"><img src="assets/urbaneja.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Urbaneja Durán, Gladys</p></div>
+            </div>
+        </section>
+
+        <section id="secretario" class="secondary-section glass-card-large">
+            <h2 class="section-title">Secretario</h2>
+            <div class="candidates-grid">
+                <div class="mini-card"><div class="mini-img"><img src="assets/alcantara.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Alcántara Moreno, Gustavo</p></div>
+                <div class="mini-card"><div class="mini-img"><img src="assets/altamiranda.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Altamiranda Vielma, Cleyzer</p></div>
+                <div class="mini-card"><div class="mini-img"><img src="assets/duque.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Duque Ramírez, Maira Y.</p></div>
+                <div class="mini-card"><div class="mini-img"><img src="assets/pacheco.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Pacheco Rivera, Juan C.</p></div>
+                <div class="mini-card"><div class="mini-img"><img src="assets/villegas.png" onerror="this.onerror=null;this.src='assets/silhouette.png';"></div><p>Villegas Febres, Juan C.</p></div>
+            </div>
+        </section>
+        
+        <section id="decanos" class="secondary-section glass-card-large">
+            <h2 class="section-title">Decanos y Decanos-Vicerrectores</h2>
+            <div class="table-container">
+                <table class="deans-table">
+                    <tr><th>Facultad o Núcleo</th><th>Candidatos</th></tr>
+                    <tr><td>Arquitectura y Diseño</td><td>Lacruz Rengel, Rafael I.<br>Trujillo Rojas, Ana L.</td></tr>
+                    <tr><td>Ingeniería</td><td>Araujo Gómez, Pedro F.<br>Muñoz Bravo, Carlos A.</td></tr>
+                    <tr><td>Ciencias</td><td>Ayala Montilla, Carlos D.<br>Lugo González, Claudio A.</td></tr>
+                    <tr><td>Ciencias Económicas y Sociales</td><td>Valeri Ramírez, Lenín C.</td></tr>
+                    <tr><td>Medicina</td><td>León de González, Wanda C.<br>Moreno Vetencourt, Gerardo</td></tr>
+                    <tr><td>Arte</td><td>Díaz Leal, Yonnys<br>Rodríguez Carrero, Luis A.</td></tr>
+                    <tr><td>Odontología</td><td>Pérez, Juan Pablo</td></tr>
+                    <tr><td>Ciencias Jurídicas y Políticas</td><td>Madriz Anaya, Raiza M.<br>Rivas Leone, José A.</td></tr>
+                    <tr><td>Farmacia y Bioanálisis</td><td>Cordero John, Yndra E.<br>Lobatón Alvarez, Robert J.<br>Rojas Silva, Julio C.</td></tr>
+                    <tr><td>Humanidades y Educación</td><td>Gómez Balza, Jorge L.<br>Guevara Barrios, Noel A.<br>Peña, Omar Antonio</td></tr>
+                    <tr><td>Ciencias Forestales y Ambientales</td><td>Quintero Márquez, Julio J.</td></tr>
+                    <tr><td>Núcleo "Pedro Rincón Gutiérrez"</td><td>Barboza Fernández, Douglas<br>Pérez Díaz, Omar A.</td></tr>
+                    <tr><td>Núcleo "Rafael Rangel"</td><td>Barreto González, Juan J.<br>Humbría Núñez, Johny J.<br>Ruza Montilla, Ivonnee C.</td></tr>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 ULA Elige. Proyecto demostrativo.</p>
+    </footer>
+
+    <!-- Modal de Información Completa -->
+    <div id="bio-modal" class="modal-overlay">
+        <div class="modal-content glass-card-large">
+            <button class="close-modal"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <div class="modal-candidate-img">
+                    <img id="modal-img" src="assets/silhouette.png" alt="Candidato">
+                </div>
+                <div>
+                    <h2 id="modal-name">Nombre</h2>
+                    <h3 id="modal-role">Candidato a Rector</h3>
+                </div>
+            </div>
+            <div class="modal-body">
+                <h4>Perfil y Trayectoria</h4>
+                <p id="modal-full-bio">Cargando información...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
